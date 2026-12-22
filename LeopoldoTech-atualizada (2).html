@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Leopoldo Tech — criação de sites, design, edição de vídeos e soluções digitais para sua marca crescer.">
+  <meta name="theme-color" content="#071426">
+  <title>Leopoldo Tech | Soluções digitais</title>
+  <style>
+    :root{--navy:#071426;--navy2:#0d2039;--blue:#1677ff;--blue2:#58a6ff;--ink:#102033;--muted:#63748a;--paper:#f5f8fc;--white:#fff;--line:#e2eaf3;--shadow:0 18px 50px rgba(7,20,38,.10)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:var(--white);line-height:1.6}
+    a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}.container{width:min(1120px,calc(100% - 40px));margin:auto}
+    .topbar{background:#04101f;color:#c9d8eb;font-size:.83rem;padding:8px 0}.topbar .container{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    header{position:sticky;top:0;z-index:20;background:rgba(7,20,38,.96);backdrop-filter:blur(12px);color:white;border-bottom:1px solid rgba(255,255,255,.08)}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:11px;font-weight:850;letter-spacing:.3px;font-size:1.12rem}.brand-mark{display:grid;place-items:center;width:42px;height:42px;border-radius:13px;background:linear-gradient(135deg,var(--blue),#0646b5);font-weight:900;color:#fff;box-shadow:0 8px 24px #1677ff55}
+    .navlinks{display:flex;gap:25px;align-items:center;font-size:.92rem;color:#d9e5f4}.navlinks a:hover{color:var(--blue2)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 19px;border-radius:10px;background:var(--blue);color:#fff;font-weight:750;border:1px solid var(--blue);transition:.2s;cursor:pointer}.nav-cta:hover,.btn:hover{background:#075ed5;transform:translateY(-1px)}.btn-outline{background:transparent;border-color:#8ebeff;color:#fff}.btn-outline:hover{background:#ffffff16}.menu-btn{display:none;background:none;border:0;color:white;font-size:1.6rem}
+    .hero{position:relative;overflow:hidden;background:radial-gradient(ellipse at 80% 25%,#1454a655,transparent 38%),linear-gradient(125deg,#071426 0%,#0a1c34 60%,#092a52 100%);color:#fff;padding:92px 0 100px}
+    .hero:after{content:"";position:absolute;width:440px;height:440px;border:1px solid #58a6ff28;border-radius:50%;right:-100px;bottom:-250px;box-shadow:0 0 0 45px #58a6ff0b,0 0 0 90px #58a6ff08}
+    .hero-grid{display:grid;grid-template-columns:1.12fr .88fr;align-items:center;gap:55px;position:relative;z-index:1}.eyebrow{display:inline-flex;gap:8px;align-items:center;color:#8fc2ff;background:#1677ff20;border:1px solid #58a6ff44;border-radius:99px;padding:7px 12px;font-size:.82rem;font-weight:750;letter-spacing:.4px}.dot{width:7px;height:7px;background:#58a6ff;border-radius:50%}
+    h1{font-size:clamp(2.6rem,5.6vw,4.65rem);line-height:1.06;letter-spacing:-2px;margin:22px 0}.gradient{background:linear-gradient(90deg,#fff,#70b5ff);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{font-size:1.12rem;color:#c4d3e5;max-width:590px;margin:0 0 28px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap}.hero-note{margin-top:24px;color:#9eb2cb;font-size:.88rem}
+    .visual{min-height:340px;position:relative;display:grid;place-items:center}.orbit{width:290px;height:290px;border:1px solid #5aa8ff66;border-radius:50%;display:grid;place-items:center;box-shadow:0 0 70px #1677ff25,inset 0 0 50px #1677ff15;position:relative}.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid #5aa8ff44;border-radius:50%}.orbit:before{inset:28px}.orbit:after{inset:58px}.lt-emblem{width:132px;height:132px;border-radius:35px;display:grid;place-items:center;font-size:3.4rem;font-weight:950;letter-spacing:-5px;background:linear-gradient(145deg,#258bff,#0645ad);box-shadow:0 20px 70px #1677ff70;z-index:1}.float-card{position:absolute;background:#102b4c;border:1px solid #5aa8ff55;border-radius:13px;padding:13px 16px;color:#eaf4ff;box-shadow:var(--shadow);font-size:.88rem}.float-card strong{display:block;font-size:1rem}.fc1{top:30px;right:0}.fc2{bottom:30px;left:0}
+    section{padding:82px 0}.section-head{text-align:center;max-width:680px;margin:0 auto 42px}.kicker{color:var(--blue);font-weight:850;text-transform:uppercase;letter-spacing:1.5px;font-size:.77rem}.section-head h2{font-size:clamp(2rem,4vw,2.8rem);letter-spacing:-1px;line-height:1.15;margin:10px 0}.section-head p{color:var(--muted);margin:0}
+    .about{background:var(--paper)}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.about-panel{background:linear-gradient(145deg,#071426,#103d73);color:#fff;border-radius:22px;padding:35px;min-height:280px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:var(--shadow)}.about-panel .big{font-size:3.8rem;font-weight:950;line-height:1;color:#71b6ff}.about-panel p{color:#c6d8ec;margin-bottom:0}.about-copy h2{font-size:2.25rem;line-height:1.15;letter-spacing:-1px;margin:10px 0 16px}.about-copy p{color:var(--muted)}.checks{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}.check{font-weight:700;font-size:.92rem}.check span{color:var(--blue);margin-right:7px}
+    .services-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}.service{border:1px solid var(--line);border-radius:17px;padding:23px;background:#fff;transition:.2s}.service:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9d8ff}.service-icon{width:48px;height:48px;border-radius:13px;background:#eaf3ff;color:var(--blue);display:grid;place-items:center;font-size:1.4rem;margin-bottom:17px}.service h3{margin:0 0 8px;font-size:1.08rem}.service p{color:var(--muted);font-size:.9rem;min-height:70px;margin:0 0 16px}.price{font-weight:850;color:var(--blue);font-size:1.05rem}.small{font-size:.78rem;color:var(--muted)}
+    .pricing{background:var(--paper)}.plans{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;align-items:stretch}.plan{background:white;border:1px solid var(--line);border-radius:19px;padding:28px;position:relative}.plan.featured{border:2px solid var(--blue);box-shadow:0 15px 45px #1677ff18}.popular{position:absolute;top:-13px;right:22px;background:var(--blue);color:white;border-radius:99px;padding:5px 12px;font-size:.72rem;font-weight:850}.plan h3{font-size:1.2rem;margin:0}.plan .plan-price{font-size:2.2rem;font-weight:900;letter-spacing:-1px;margin:12px 0 3px}.plan .plan-price small{font-size:.85rem;color:var(--muted);font-weight:600;letter-spacing:0}.plan>p{color:var(--muted);font-size:.9rem;min-height:48px}.plan ul{list-style:none;padding:0;margin:22px 0}.plan li{padding:7px 0;color:#40536a;font-size:.91rem}.plan li:before{content:"✓";color:var(--blue);font-weight:900;margin-right:9px}.plan .btn{width:100%}
+    .portfolio-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.project{border-radius:17px;overflow:hidden;border:1px solid var(--line);background:#fff}.project-art{height:190px;padding:20px;display:flex;align-items:end;color:#fff;position:relative;overflow:hidden}.project-art:before{content:"";position:absolute;width:210px;height:210px;border:30px solid #ffffff20;border-radius:50%;right:-35px;top:-80px}.project-art strong{font-size:1.35rem;position:relative;z-index:1}.art1{background:linear-gradient(135deg,#09224a,#1677ff)}.art2{background:linear-gradient(135deg,#101827,#596b88)}.art3{background:linear-gradient(135deg,#092f40,#00a6a6)}.project-info{padding:17px 19px}.project-info b{display:block}.project-info span{font-size:.85rem;color:var(--muted)}
+    .process{background:var(--navy);color:#fff}.process .section-head p{color:#b3c4d8}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}.step{border-top:2px solid #2e79d5;padding-top:18px}.step-num{color:#68adff;font-size:.8rem;font-weight:900}.step h3{margin:7px 0}.step p{color:#b3c4d8;font-size:.9rem;margin:0}
+    .contact{background:var(--paper)}.contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:35px;align-items:start}.contact-info{background:var(--navy);color:#fff;padding:30px;border-radius:19px}.contact-info h3{font-size:1.5rem;margin:0 0 10px}.contact-info p{color:#b8c9dd}.contact-line{padding:14px 0;border-top:1px solid #ffffff20;color:#dce9f8}.contact-line b{display:block;color:#fff;font-size:.9rem}.form{background:#fff;border:1px solid var(--line);border-radius:19px;padding:28px;box-shadow:var(--shadow)}.form h3{margin:0 0 5px;font-size:1.35rem}.form>p{color:var(--muted);font-size:.9rem;margin-top:0}.fields{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field{display:flex;flex-direction:column;gap:6px;margin-bottom:14px}.field.full{grid-column:1/-1}.field label{font-size:.85rem;font-weight:750}.field input,.field select,.field textarea{border:1px solid #d7e1ec;border-radius:9px;padding:12px 13px;outline:none;background:#fff;color:var(--ink);width:100%}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--blue);box-shadow:0 0 0 3px #1677ff18}.field textarea{min-height:110px;resize:vertical}.form .btn{width:100%}.form-note{font-size:.76rem;color:var(--muted);margin:12px 0 0}
+    footer{background:#040e1b;color:#c2d0e0;padding:35px 0}.footer-row{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}.footer-brand{font-weight:900;color:#fff}.footer-links{display:flex;gap:18px;font-size:.85rem}.copyright{font-size:.8rem;color:#8193aa;margin-top:22px;border-top:1px solid #ffffff16;padding-top:18px}
+    .whatsapp{position:fixed;right:20px;bottom:20px;z-index:30;background:#18a957;color:#fff;border-radius:99px;padding:13px 18px;font-weight:850;box-shadow:0 8px 25px #0003;display:flex;align-items:center;gap:8px}.whatsapp:hover{background:#128747}
+    @media(max-width:900px){.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.visual{min-height:300px}.services-grid{grid-template-columns:repeat(2,1fr)}.plans{grid-template-columns:1fr 1fr}.plan:last-child{grid-column:1/-1}.steps{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:650px){.container{width:min(100% - 30px,1120px)}.nav{height:66px}.menu-btn{display:block}.navlinks{display:none;position:absolute;top:66px;left:0;right:0;background:#071426;padding:18px 22px 24px;flex-direction:column;align-items:stretch;gap:17px;border-top:1px solid #ffffff18}.navlinks.open{display:flex}.nav-cta{display:none}.hero{padding:65px 0 70px}.hero-grid{gap:10px}h1{letter-spacing:-1.3px}.visual{min-height:270px}.orbit{width:235px;height:235px}.lt-emblem{width:110px;height:110px;font-size:2.8rem}.fc1{right:-2px;top:5px}.fc2{left:-2px;bottom:5px}section{padding:62px 0}.services-grid,.plans,.portfolio-grid{grid-template-columns:1fr}.plan:last-child{grid-column:auto}.service p{min-height:0}.checks{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.fields{grid-template-columns:1fr}.field.full{grid-column:auto}.form{padding:21px}.footer-row{align-items:flex-start;flex-direction:column}.whatsapp{right:12px;bottom:12px;padding:12px 15px;font-size:.88rem}}
+  </style>
+</head>
+<body>
+  <!-- CONFIGURAÇÃO: troque o número abaixo pelo WhatsApp da empresa, com código do país e DDD, somente números. Ex.: 5511999999999 -->
+  <script>const WHATSAPP_NUMBER = "5544998197084";</script>
+  <div class="topbar"><div class="container"><span>Atendimento digital • Brasil</span><span>Ideias que viram soluções.</span></div></div>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#inicio" aria-label="Leopoldo Tech início"><span class="brand-mark">LT</span><span>LEOPOLDO <span style="color:#58a6ff">TECH</span></span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false">☰</button>
+      <nav class="navlinks" id="navlinks">
+        <a href="#inicio">Início</a><a href="#sobre">Sobre</a><a href="#servicos">Serviços</a><a href="#planos">Pacotes</a><a href="#portfolio">Portfólio</a><a href="#contato">Contato</a>
+      </nav>
+      <a class="nav-cta" href="#contato">Solicitar orçamento ↗</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow"><span class="dot"></span> SUA PARCEIRA DIGITAL</span>
+          <h1>Seu próximo passo no digital começa <span class="gradient">aqui.</span></h1>
+          <p>Criamos experiências digitais que ajudam marcas, profissionais e negócios a se destacarem. Design, tecnologia e criatividade trabalhando juntos.</p>
+          <div class="hero-actions"><a class="btn" href="#servicos">Conheça os serviços <span>→</span></a><a class="btn btn-outline" href="#contato">Fale com a gente</a></div>
+          <div class="hero-note">Sites • Design • Vídeos • Soluções digitais</div>
+        </div>
+        <div class="visual" aria-label="Símbolo da Leopoldo Tech">
+          <div class="orbit"><div class="lt-emblem">LT</div></div>
+          <div class="float-card fc1">✦ <strong>Design moderno</strong><span>Identidade que marca</span></div>
+          <div class="float-card fc2">⌘ <strong>Soluções digitais</strong><span>Feitas para seu objetivo</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="sobre">
+      <div class="container about-grid">
+        <div class="about-panel"><div><span class="eyebrow">QUEM SOMOS</span><div class="big">LT.</div></div><div><h3>Leopoldo Tech</h3><p>Uma agência virtual focada em transformar ideias em projetos digitais claros, úteis e atraentes.</p></div></div>
+        <div class="about-copy"><span class="kicker">Sobre a empresa</span><h2>Tecnologia com criatividade e propósito.</h2><p>A Leopoldo Tech oferece serviços digitais para quem quer começar, melhorar ou fortalecer sua presença na internet. Nosso foco é entender cada projeto e propor uma solução adequada ao objetivo e ao orçamento.</p><p>Trabalhamos com comunicação próxima, processos simples e atenção aos detalhes — do primeiro contato à entrega.</p><div class="checks"><div class="check"><span>✓</span> Atendimento online</div><div class="check"><span>✓</span> Soluções personalizadas</div><div class="check"><span>✓</span> Orçamento transparente</div><div class="check"><span>✓</span> Foco no resultado</div></div></div>
+      </div>
+    </section>
+
+    <section id="servicos">
+      <div class="container">
+        <div class="section-head"><span class="kicker">O que fazemos</span><h2>Serviços para sua presença digital</h2><p>Escolha o que seu projeto precisa. Os valores abaixo são preços iniciais de referência e podem variar conforme o escopo.</p></div>
+        <div class="services-grid">
+          <article class="service"><div class="service-icon">⌘</div><h3>Criação de sites</h3><p>Landing pages e sites institucionais responsivos para apresentar seu negócio.</p><div class="price">R$ 80</div></article>
+          <article class="service"><div class="service-icon">✦</div><h3>Criação de banners</h3><p>Banners digitais e artes de divulgação para sua marca.</p><div class="price">R$ 20</div></article>
+          <article class="service"><div class="service-icon">✧</div><h3>Criação de logotipos</h3><p>Logotipos personalizados para dar identidade à sua marca.</p><div class="price">R$ 15</div></article>
+          <article class="service"><div class="service-icon">▶</div><h3>Edição de vídeos</h3><p>Edição de vídeos curtos para Reels, TikTok, Shorts e conteúdo digital.</p><div class="price">R$ 20</div></article>
+          <article class="service"><div class="service-icon">↻</div><h3>Rodada extra de ajustes</h3><p>Solicite uma rodada adicional de alterações em um material já produzido, conforme o escopo combinado.</p><div class="price">R$ 20</div></article>
+        </div>
+        <p class="small" style="text-align:center;margin-top:20px">Preços ilustrativos para lançamento. O orçamento final será confirmado antes do início de cada serviço.</p>
+      </div>
+    </section>
+
+    <section class="pricing" id="planos">
+      <div class="container">
+        <div class="section-head"><span class="kicker">Planos e pacotes</span><h2>Um começo do tamanho da sua ideia</h2><p>Pacotes de referência que podem ser adaptados às necessidades de cada cliente.</p></div>
+        <div class="plans">
+          <article class="plan"><span class="popular" style="background:#15965b">EXPERIMENTE</span><h3>Grátis</h3><div class="plan-price">R$ 0 <small>/ primeiro mês</small></div><p>Experimente a LeopoldoTech gratuitamente durante os primeiros 30 dias.</p><ul><li>Acesso ao atendimento inicial</li><li>Conheça os serviços e opções</li><li>Orientação para escolher seu plano</li><li>Válido somente no primeiro mês</li></ul><a class="btn" href="#contato" data-plan="Grátis">Quero o plano grátis</a></article>
+          <article class="plan"><h3>Start</h3><div class="plan-price">R$ 30</div><p>Para dar os primeiros passos nas redes sociais.</p><ul><li>5 artes para redes sociais</li><li>1 banner digital</li><li>1 rodada de ajustes</li><li>Entrega digital</li></ul><a class="btn" href="#contato" data-plan="Start">Quero o Start</a></article>
+          <article class="plan featured"><span class="popular">MAIS COMPLETO</span><h3>Profissional</h3><div class="plan-price">R$ 50</div><p>Para manter uma comunicação visual consistente.</p><ul><li>12 artes para redes sociais</li><li>2 vídeos curtos editados</li><li>1 banner personalizado</li><li>Até 2 rodadas de ajustes</li></ul><a class="btn" href="#contato" data-plan="Profissional">Quero o Profissional</a></article>
+          <article class="plan"><h3>Premium</h3><div class="plan-price">R$ 70</div><p>Um pacote ampliado para fortalecer sua marca.</p><ul><li>20 artes para redes sociais</li><li>5 vídeos curtos editados</li><li>Identidade visual básica</li><li>Suporte prioritário durante o projeto</li></ul><a class="btn" href="#contato" data-plan="Premium">Quero o Premium</a></article>
+        </div>
+        <p class="small" style="text-align:center;margin-top:20px">Depois do primeiro mês gratuito, ganhe 20% de desconto na primeira contratação paga! O plano grátis é válido uma única vez, por 30 dias. Os pacotes não incluem investimento em anúncios, hospedagem, domínio ou serviços de terceiros, salvo quando especificado no orçamento.</p>
+      </div>
+    </section>
+
+    <section id="portfolio">
+      <div class="container">
+        <div class="section-head"><span class="kicker">Nosso portfólio</span><h2>Ideias que podem ganhar vida</h2><p>Exemplos conceituais de projetos. Não representam trabalhos já realizados para clientes.</p></div>
+        <div class="portfolio-grid">
+          <article class="project"><div class="project-art art1"><strong>NovaWave<br>Studio</strong></div><div class="project-info"><b>Landing page conceitual</b><span>Design web • Apresentação de marca</span></div></article>
+          <article class="project"><div class="project-art art2"><strong>Urban<br>Wear</strong></div><div class="project-info"><b>Identidade para loja</b><span>Direção visual • Redes sociais</span></div></article>
+          <article class="project"><div class="project-art art3"><strong>Verde<br>Vivo</strong></div><div class="project-info"><b>Campanha digital</b><span>Conteúdo • Criativos para divulgação</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="process">
+      <div class="container">
+        <div class="section-head"><span class="kicker">Como funciona</span><h2>Do primeiro contato à entrega</h2><p>Um processo simples para manter tudo organizado e transparente.</p></div>
+        <div class="steps">
+          <div class="step"><span class="step-num">01 / CONTATO</span><h3>Conte sua ideia</h3><p>Explique o que precisa e qual resultado espera alcançar.</p></div>
+          <div class="step"><span class="step-num">02 / ORÇAMENTO</span><h3>Alinhamos o projeto</h3><p>Definimos escopo, prazo, valor e condições antes de começar.</p></div>
+          <div class="step"><span class="step-num">03 / PRODUÇÃO</span><h3>Criamos a solução</h3><p>Desenvolvemos o trabalho e compartilhamos a evolução combinada.</p></div>
+          <div class="step"><span class="step-num">04 / ENTREGA</span><h3>Você recebe</h3><p>Entregamos os arquivos ou projeto conforme o que foi contratado.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contato">
+      <div class="container">
+        <div class="section-head"><span class="kicker">Vamos conversar?</span><h2>Conte o que você precisa</h2><p>Envie seu pedido para receber um primeiro contato e alinhar os detalhes do orçamento.</p></div>
+        <div class="contact-grid">
+          <aside class="contact-info"><h3>Vamos tirar sua ideia do papel?</h3><p>Preencha o formulário. Ele abrirá uma conversa no WhatsApp com os dados do seu pedido para você revisar e enviar.</p><div class="contact-line"><b>✉ Atendimento</b>Online, mediante disponibilidade</div><div class="contact-line"><b>◷ Horário</b>A combinar no primeiro contato</div><div class="contact-line"><b>⌖ Área de atendimento</b>Brasil • 100% online</div></aside>
+          <form class="form" id="orderForm">
+            <h3>Solicitar orçamento</h3><p>Os campos com * são obrigatórios.</p>
+            <div class="fields">
+              <div class="field"><label for="name">Seu nome *</label><input id="name" name="name" required placeholder="Como podemos chamar você?"></div>
+              <div class="field"><label for="email">Seu e-mail *</label><input id="email" name="email" type="email" required placeholder="voce@email.com"></div>
+              <div class="field"><label for="service">Serviço desejado *</label><select id="service" name="service" required><option value="">Selecione um serviço</option><option>Criação de sites</option><option>Design e identidade visual</option><option>Edição de vídeos</option><option>Rodada extra de ajustes (R$ 20)</option><option>Soluções com IA</option><option>Plano Grátis (primeiro mês)</option><option>Pacote Start</option><option>Pacote Profissional</option><option>Pacote Premium</option><option>Outro / Ainda não sei</option></select></div>
+              <div class="field"><label for="budget">Orçamento aproximado</label><select id="budget" name="budget"><option>Prefiro conversar</option><option>Até R$ 100</option><option>R$ 100 a R$ 300</option><option>R$ 300 a R$ 500</option><option>Acima de R$ 500</option></select></div>
+              <div class="field full"><label for="details">Conte um pouco sobre seu projeto *</label><textarea id="details" name="details" required placeholder="O que você precisa? Tem algum prazo ou referência?"></textarea></div>
+            </div>
+            <button class="btn" type="submit">Enviar pedido pelo WhatsApp ↗</button>
+            <p class="form-note">Ao continuar, o WhatsApp será aberto com a mensagem preenchida. Você poderá revisar e enviar. Seus dados não são armazenados por este site.</p>
+            <p id="formStatus" class="small" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="container"><div class="footer-row"><a class="brand" href="#inicio"><span class="brand-mark">LT</span><span>LEOPOLDO <span style="color:#58a6ff">TECH</span></span></a><div class="footer-links"><a href="#sobre">Sobre</a><a href="#servicos">Serviços</a><a href="#contato">Contato</a></div><span>Feito para conectar ideias.</span></div><div class="copyright">© <span id="year"></span> Leopoldo Tech. Todos os direitos reservados. Valores e condições sujeitos a confirmação em orçamento.</div></div></footer>
+
+  <a class="whatsapp" id="whatsLink" href="#contato" aria-label="Falar com a Leopoldo Tech pelo WhatsApp">◉ WhatsApp</a>
+  <script>
+    const menuBtn=document.getElementById('menuBtn');
+    const navlinks=document.getElementById('navlinks');
+    menuBtn.addEventListener('click',()=>{const open=navlinks.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(open));menuBtn.textContent=open?'×':'☰';});
+    navlinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{navlinks.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');menuBtn.textContent='☰';}));
+    document.getElementById('year').textContent=new Date().getFullYear();
+    function validWhatsApp(){return /^\d{12,13}$/.test(WHATSAPP_NUMBER)&&!/^550{10,11}$/.test(WHATSAPP_NUMBER);}
+    const whatsLink=document.getElementById('whatsLink');
+    whatsLink.addEventListener('click',e=>{if(!validWhatsApp()){e.preventDefault();document.getElementById('contato').scrollIntoView({behavior:'smooth'});document.getElementById('formStatus').textContent='Para ativar o WhatsApp, configure o número da empresa no início do arquivo HTML.';}});
+    document.querySelectorAll('[data-plan]').forEach(btn=>btn.addEventListener('click',()=>{document.getElementById('service').value='Pacote '+btn.dataset.plan;}));
+    document.getElementById('orderForm').addEventListener('submit',e=>{
+      e.preventDefault();
+      const form=e.currentTarget;
+      if(!form.reportValidity())return;
+      if(!validWhatsApp()){document.getElementById('formStatus').textContent='O formulário está pronto, mas falta configurar o número de WhatsApp da empresa no início do arquivo HTML. Substitua 5500000000000 pelo número com país e DDD.';return;}
+      const data=new FormData(form);
+      const message=[
+        'Olá! Gostaria de solicitar um orçamento com a Leopoldo Tech.',
+        '',
+        'Nome: '+data.get('name'),
+        'E-mail: '+data.get('email'),
+        'Serviço: '+data.get('service'),
+        'Orçamento: '+data.get('budget'),
+        'Detalhes: '+data.get('details')
+      ].join('\n');
+      window.open('https://wa.me/'+WHATSAPP_NUMBER+'?text='+encodeURIComponent(message),'_blank','noopener');
+      document.getElementById('formStatus').textContent='Conversa preparada no WhatsApp. Revise a mensagem e toque em enviar.';
+    });
+  </script>
+</body>
+</html>
